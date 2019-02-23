@@ -10,3 +10,6 @@ significance test to eliminate chance hotspots.
 preferred directions. Therefore, it cannot be assumed that hotspots are always circular. According to environmental
 criminology, for example, diffusion of crimes is faster along the directions of highways and major roads which usually
 have denser and faster flow of population. Here, we detect elliptical hotspots which do not assume the isotropy of activity diffusion.
+
+> [4] P. J. Brantingham and P. L. Brantingham. Environmental criminology. Sage Publications Beverly Hills, CA, 1981.  
+[8] M. Ernst, M. Lang, and S. Davis. Dangerous by design: Solving the epidemic of preventable pedestrian deaths. 2011.
