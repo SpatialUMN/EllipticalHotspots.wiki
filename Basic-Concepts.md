@@ -21,6 +21,6 @@ A standard ellipse centered at (2.5, 2) with an x-radius of 1.5 and a y-radius o
 
 ![fig3](https://github.com/SpatialUMN/EllipticalHotspots/blob/master/images/fig3.PNG)  
 
->[10] M. Kulldorff. Satscan user guide for version 9.4. http://www.satscan.org/cgi-bin/satscan/register.pl/SaTScan_Users_Guide.pdf?todo= process_userguide_download.  
+>[10] M. Kulldorff. Satscan user guide for version 9.4. http://www.satscan.org/cgi-bin/satscan/register.pl/SaTScan_Users_Guide.pdf?todo=process_userguide_download.  
 [11] M. Kulldorff. A spatial scan statistic. Communications in Statistics-Theory and methods, 26(6):1481-1496, 1997.  
 [14] D. B. Neill and A. W. Moore. Rapid detection of significant spatial clusters. In Proceedings of the tenth ACM SIGKDD international conference on Knowledge discovery and data mining, pages 256-265. ACM, 2004.
